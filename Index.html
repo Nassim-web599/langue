@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Langue Paya</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: #1e40af;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      margin-top: 1.5rem;
+      border-radius: 8px;
+    }
+    h2 {
+      color: #1e40af;
+    }
+    .example {
+      background: #eef2ff;
+      padding: 1rem;
+      border-left: 4px solid #1e40af;
+      margin: 1rem 0;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Langue (nom à définir)</h1>
+    <p>Une langue inventée où « bonjour » se dit <strong>paya</strong></p>
+  </header>
+
+  <section>
+    <h2>Présentation</h2>
+    <p>
+      Cette langue est une langue inventée pour communiquer de façon simple et originale.
+      Le premier mot officiel est <strong>paya</strong>, qui signifie « bonjour ».
+    </p>
+  </section>
+
+  <section>
+    <h2>Alphabet et sons</h2>
+    <p>Les mots s’écrivent comme ils se prononcent.</p>
+    <div class="example">
+      <strong>Exemples :</strong><br />
+      pa = son doux<br />
+      ya = son clair<br />
+      paya = bonjour
+    </div>
+  </section>
+<h3>Ajouter un mot</h3>
+
+<form id="wordForm">
+  <input type="text" id="langWord" placeholder="Mot (langue Paya)" required><br><br>
+  <input type="text" id="frWord" placeholder="Traduction française" required><br><br>
+  <button type="submit">Ajouter</button>
+</form>
+  <section>
+    <h2>Vocabulaire</h2>
+    <div class="example">
+      paya = bonjour<br>
+      amoli = merci<br>
+      taya = au revoir<br>
+    </div>
+  </section>
+
+  <footer>
+    <p>Langue en création • Version 1.0</p>
+  </footer>
+
+<a href="http://www.freevisitorcounters.com">on freevisitorcounters.com</a>
+<script type="text/javascript" src="https://www.freevisitorcounters.com/auth.php?id=36729b383e61721d3af398996389431e46756f92"></script>
+<script type="text/javascript" src="https://www.freevisitorcounters.com/en/home/counter/1468796/t/2"></script>
+<script>
+document.getElementById("wordForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const lang = document.getElementById("langWord").value;
+  const fr = document.getElementById("frWord").value;
+
+  const vocab = document.getElementById("vocabulaire");
+  vocab.innerHTML += lang + " = " + fr + "<br>";
+
+  this.reset();
+});
+</script>
+</body>
+</html>
